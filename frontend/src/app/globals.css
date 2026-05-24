@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 222 47% 5%;
+    --foreground: 213 31% 91%;
+    --card: 222 47% 6%;
+    --card-foreground: 213 31% 91%;
+    --popover: 222 47% 5%;
+    --popover-foreground: 213 31% 91%;
+    --primary: 195 100% 50%;
+    --primary-foreground: 222 47% 5%;
+    --secondary: 217 33% 12%;
+    --secondary-foreground: 213 31% 91%;
+    --muted: 217 33% 12%;
+    --muted-foreground: 215 20% 50%;
+    --accent: 217 33% 12%;
+    --accent-foreground: 213 31% 91%;
+    --destructive: 0 63% 40%;
+    --destructive-foreground: 213 31% 91%;
+    --border: 217 33% 10%;
+    --input: 217 33% 12%;
+    --ring: 195 100% 50%;
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border box-border;
+  }
+
+  html {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-[#060b18] text-slate-100 antialiased;
+    background: radial-gradient(
+        ellipse 80% 40% at 50% -10%,
+        rgba(6, 182, 212, 0.06),
+        transparent
+      ),
+      #060b18;
+  }
+
+  /* Hide scrollbar track but keep functionality */
+  .scrollbar-none {
+    scrollbar-width: none;
+  }
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Thin custom scrollbar for main content */
+  ::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.14);
+  }
+}
+
+@layer utilities {
+  /* Glassmorphism card */
+  .glass {
+    @apply bg-white/[0.03] backdrop-blur-md border border-white/[0.07];
+  }
+  .glass-hover {
+    @apply hover:bg-white/[0.05] transition-colors duration-200;
+  }
+
+  /* Gradient text shorthand */
+  .gradient-text {
+    @apply bg-gradient-to-r from-cyan-400 via-blue-400 to-emerald-400 bg-clip-text text-transparent;
+  }
+  .gradient-text-cyan {
+    @apply bg-gradient-to-r from-cyan-300 to-blue-400 bg-clip-text text-transparent;
+  }
+
+  /* Glow effects */
+  .glow-cyan {
+    box-shadow: 0 0 20px rgba(6, 182, 212, 0.35);
+  }
+  .glow-emerald {
+    box-shadow: 0 0 20px rgba(16, 185, 129, 0.35);
+  }
+  .glow-blue {
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.35);
+  }
+
+  /* Card hover lift */
+  .card-hover {
+    @apply transition-all duration-200 hover:-translate-y-0.5 hover:shadow-lg;
+  }
+}

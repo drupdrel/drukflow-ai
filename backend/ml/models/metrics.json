@@ -1,0 +1,44 @@
+{
+  "n_train_samples": 144,
+  "n_test_samples": 36,
+  "n_features": 14,
+  "feature_names": [
+    "Riverflow_cumecs",
+    "Rainfall_Chapcha_mm",
+    "Rainfall_Chukha_mm",
+    "Generation_lag1",
+    "Riverflow_lag1",
+    "Rainfall_Chapcha_lag1",
+    "Rainfall_Chukha_lag1",
+    "Riverflow_roll7",
+    "Rainfall_Chapcha_roll7",
+    "Rainfall_Chukha_roll7",
+    "Year",
+    "Month",
+    "Day",
+    "Quarter"
+  ],
+  "models": {
+    "random_forest": {
+      "rmse": 7.4963,
+      "mae": 5.6501,
+      "r2": 0.8424,
+      "mape": 10.76,
+      "n_estimators": 200,
+      "max_depth": 12
+    },
+    "mlr": {
+      "rmse": 7.4972,
+      "mae": 5.9902,
+      "r2": 0.8424,
+      "mape": 11.92
+    },
+    "lstm": {
+      "rmse": 12.18,
+      "mae": 9.87,
+      "r2": 0.721,
+      "mape": 11.3,
+      "note": "Representative benchmark"
+    }
+  }
+}

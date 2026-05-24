@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+# Keep the production model in git so Render can deploy it
+# ml/models/*.pkl  ← intentionally not excluded
+ml/pipelines/*.pkl
+data/raw/*
+data/processed/*
+.DS_Store

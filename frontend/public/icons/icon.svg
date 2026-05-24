@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#060b18"/>
+  <!-- Gradient definitions -->
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#06b6d4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:1" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="8" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <!-- Water droplet icon -->
+  <g filter="url(#glow)">
+    <path d="M256 96 C256 96, 160 220, 160 300 C160 354 203 396 256 396 C309 396 352 354 352 300 C352 220 256 96 256 96 Z" fill="url(#grad)"/>
+    <!-- Highlight -->
+    <ellipse cx="230" cy="280" rx="18" ry="28" fill="white" opacity="0.2" transform="rotate(-20 230 280)"/>
+  </g>
+</svg>
